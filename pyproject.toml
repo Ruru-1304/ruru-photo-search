@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruru-photo-search"
+version = "0.1.0"
+description = "Search your photos with a sentence, on your own computer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["numpy>=1.26", "pillow>=10", "tokenizers>=0.20"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.2"]
+
+[project.scripts]
+ruru-photo-search = "ruru_photo_search.__main__:main"
+
+[tool.setuptools]
+packages = ["ruru_photo_search"]
